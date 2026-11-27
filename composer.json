@@ -12,8 +12,8 @@
     }
   ],
   "require": {
-    "drupal/core": "~10 || ~11",
-    "drupal/klaro": "~3",
-    "drupal/menu_link_attributes": "~1"
+    "drupal/core": "^10.6 || ^11.4 || ^12.0",
+    "drupal/klaro": "^3",
+    "drupal/menu_link_attributes": "^1"
   }
 }
